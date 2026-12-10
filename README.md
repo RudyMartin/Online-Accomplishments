@@ -1,6 +1,6 @@
 # Online-Accomplishments
 
-For current work, see my [GitHub portfolio](https://github.com/RudyMartin) and [LinkedIn](https://www.linkedin.com/in/rudymartin).
+For current work, see my [GitHub portfolio](https://github.com/RudyMartin), [LinkedIn](https://www.linkedin.com/in/rudymartin) and [Google Scholar](https://scholar.google.com/citations?hl=en&user=vq49JHEAAAAJ).
 
 Links to online training accomplishments
 
