@@ -1,4 +1,7 @@
 # Online-Accomplishments
+
+For current work, see my [GitHub portfolio](https://github.com/RudyMartin) and [LinkedIn](https://www.linkedin.com/in/rudymartin).
+
 Links to online training accomplishments
 
 ## Specializations
@@ -17,3 +20,7 @@ Links to online training accomplishments
 ## Deep Learning Courses
 * Neural Networks and Deep Learning  
   https://www.coursera.org/account/accomplishments/verify/ZAHSZBQJ34VT
+
+## License
+
+The original README text is available under the [MIT License](LICENSE). The certificate PDFs and linked third-party materials retain their respective terms.
