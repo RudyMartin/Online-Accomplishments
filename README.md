@@ -1,6 +1,6 @@
 # Online-Accomplishments
 
-For current work, see my [GitHub portfolio](https://github.com/RudyMartin), [LinkedIn](https://www.linkedin.com/in/rudymartin) and [Google Scholar](https://scholar.google.com/citations?hl=en&user=vq49JHEAAAAJ).
+For current work, see my [GitHub portfolio](https://github.com/RudyMartin), [LinkedIn](https://www.linkedin.com/in/rudymartin), [Google Scholar](https://scholar.google.com/citations?hl=en&user=vq49JHEAAAAJ), and my [Idiyas inventor profile](https://idiyas.com/inventor/rudolph-a-martin).
 
 Links to online training accomplishments
 
